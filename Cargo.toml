@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "crates/tl-lexer",
+    "crates/tl-parser",
+    "crates/tl-types",
+    "crates/tl-interp",
+    "crates/tl-cli",
+]
+resolver = "2"
