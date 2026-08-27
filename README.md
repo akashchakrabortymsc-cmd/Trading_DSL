@@ -1,6 +1,6 @@
 # trade-lang
 
-A domain-specific language for writing algorithmic trading strategies in plain text, executed by a Rust runtime with sub-microsecond order emission.
+A domain-specific language for writing algorithmic trading strategies in plain text, executed by a Rust runtime with sub-microsecond order emission...
 
 Write a strategy once. Backtest it, paper trade it, live trade it — without changing a single line.
 
